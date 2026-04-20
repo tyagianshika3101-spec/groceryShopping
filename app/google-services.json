@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "180905252082",
+    "project_id": "grocery-shopping-aap",
+    "storage_bucket": "grocery-shopping-aap.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180905252082:android:11d4c962c6dc0970306c6b",
+        "android_client_info": {
+          "package_name": "com.example.groceryshoppingaap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmBDBAksjH6qpCNMTvD9VVdz5i1A1O2ns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
